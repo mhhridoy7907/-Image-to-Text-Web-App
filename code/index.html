@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+  <title>MH HRIDOY</title>
+    <link rel="icon" href="https://i.pinimg.com/736x/64/62/d2/6462d22c90c6388a1b8dc48645d57baf.jpg">
+
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+<link rel="stylesheet" herf="st.css">
+  
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>OCR Scanner</h2>
+
+<input type="file" id="fileInput" accept="image/*" multiple>
+
+<div class="preview" id="preview"></div>
+
+<div class="progressBar">
+    <div class="progress" id="progress"></div>
+</div>
+
+<div class="status" id="status">Select an image to start</div>
+
+<div class="buttons">
+    <button onclick="startOCR()">Start OCR</button>
+    <button onclick="copyText()">Copy</button>
+    <button onclick="downloadText()">Download .txt</button>
+</div>
+
+<textarea id="output" placeholder="Extracted text will appear here..."></textarea>
+
+</div>
+
+<script src="F.js"></script>
+
+</body>
+</html>
